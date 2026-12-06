@@ -26,8 +26,8 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Studio di Ricevimento",
-    content: "Via Tiburtina Valeria, 87 - 65129 - Pescara (PE)",
-    href: "https://maps.google.com/?q=Via+Tiburtina+Valeria+87+Pescara",
+    content: " Via Piomba, 20, 65128 Pescara PE",
+    href: "https://maps.app.goo.gl/KMTPYKX1SEdNZGn96",
   },
   {
     icon: Clock,
