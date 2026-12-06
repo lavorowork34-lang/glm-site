@@ -7,6 +7,23 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 
 export async function POST(req: NextRequest) {
   try {
+    const stripeSecretKey = process.env.STRIPE_SECRET_KEY;
+
+    // Se Stripe non è configurato, restituisce un errore controllato
+    if (!stripeSecretKey) {
+      return NextResponse.json(
+        {
+          error: 'Il sistema di pagamento non è attualmente disponibile.',
+        },
+        { status: 503 }
+      );
+    }
+
+    // Inizializza Stripe soltanto quando viene effettuata una richiesta
+    const stripe = new Stripe(stripeSecretKey, {
+      apiVersion: '2025-05-28.basil',
+    });
+
     const data = await req.json();
     const { amount, items } = data;
 
@@ -31,10 +48,11 @@ export async function POST(req: NextRequest) {
       { status: 200 }
     );
   } catch (error: unknown) {
-    const errorMessage = error instanceof Error ? error.message : 'An error occurred';
+    console.error('Stripe payment error:', error);
+
     return NextResponse.json(
-      { error: errorMessage },
-      { status: 400 }
+      { error: 'Impossibile elaborare il pagamento.' },
+      { status: 500 }
     );
   }
 }
