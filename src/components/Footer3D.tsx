@@ -104,7 +104,11 @@ export default function Footer3D() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-gray-400" style={{ fontFamily: "'Poppins', sans-serif" }}>
                 <MapPin className="w-5 h-5 text-sky-400 flex-shrink-0 mt-1" />
+<<<<<<< HEAD
                 <span> Via Piomba, 20, 65128 Pescara PE</span>
+=======
+                <span>Via Piomba, 20, 65128 Pescara PE</span>
+>>>>>>> de61700 (Aggiorna indirizzi contatti e footer)
               </li>
               <li className="flex items-center gap-3 text-gray-400" style={{ fontFamily: "'Poppins', sans-serif" }}>
                 <Phone className="w-5 h-5 text-sky-400 flex-shrink-0" />
