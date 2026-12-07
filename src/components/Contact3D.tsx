@@ -26,7 +26,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Studio di Ricevimento",
-    content: " Via Piomba, 20, 65128 Pescara PE",
+    content: "Via Piomba, 20, 65128 Pescara PE",
     href: "https://maps.app.goo.gl/KMTPYKX1SEdNZGn96",
   },
   {
