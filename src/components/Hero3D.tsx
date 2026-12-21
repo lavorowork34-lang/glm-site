@@ -68,7 +68,7 @@ export default function Hero3D() {
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.4 }}
                   >
-                    CHINESIOLOGO POSTUROLOGO CLINICO e BIOLOGO NUTRIZIONISTA
+                    BIOLOGO NUTRIZIONISTA, CHINESIOLOGO e POSTUROLOGO CLINICO A PESCARA
                     <br />
                     <span className="text-sky-600 dark:text-sky-400 font-medium">
                       Il tuo Dottore per una vita più sana e equilibrata

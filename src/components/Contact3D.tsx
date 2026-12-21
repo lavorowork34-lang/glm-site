@@ -14,8 +14,8 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Telefono / WhatsApp",
-    content: "+39 338 34 80 688",
-    href: "tel:+393383480688",
+    content: "+39 338 848 0688",
+    href: "tel:+393388480688",
   },
   {
     icon: Mail,
@@ -26,7 +26,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Studio di Ricevimento",
-    content: "Via Piomba, 20, 65128 Pescara PE",
+    content: "BodyMind Clinic, Via Piomba 20, 65128 Pescara PE",
     href: "https://maps.app.goo.gl/xCB4rf3SYZMMxcab7",
   },
   {

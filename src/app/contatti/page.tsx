@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import ContattiClient from "../../components/ContattiClient";
 
 export const metadata: Metadata = {
-  title: "Contatti | Dr. Gian Lorenzo Malvasi - Nutrizionista Pescara",
-  description: "Contatta il Dr. Malvasi per una consulenza personalizzata a Pescara o online. Prenota il tuo appuntamento per migliorare salute e benessere.",
-  keywords: ["contatti nutrizionista", "prenota consulenza", "nutrizionista Pescara", "Dr. Malvasi"],
+  title: "Contatti – Nutrizionista a Pescara, Via Piomba 20",
+  description:
+    "Ricevo presso BodyMind Clinic, Via Piomba 20, Pescara. Lun–Ven 9–19, sabato su appuntamento. Tel. e WhatsApp 338 848 0688.",
+  alternates: { canonical: "/contatti" },
 };
 
 export default function ContattiPage() {

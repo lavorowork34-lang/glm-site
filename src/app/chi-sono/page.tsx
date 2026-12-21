@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import ChiSonoClient from "../../components/ChiSonoClient";
 
 export const metadata: Metadata = {
-  title: "Chi Sono | Dr. Gian Lorenzo Malvasi - Posturologo & Nutrizionista",
-  description: "Conosci il Dr. Gian Lorenzo Malvasi: Chinesiologo Posturologo Clinico e Biologo Nutrizionista specializzato in percorsi di salute integrata.",
-  keywords: ["Gian Lorenzo Malvasi", "chi sono", "posturologo Pescara", "nutrizionista Pescara"],
+  title: "Chi sono – Biologo nutrizionista a Pescara",
+  description:
+    "Biologo nutrizionista, chinesiologo e posturologo clinico. Oltre 10 anni di esperienza e il metodo Macro Balance Synergy.",
+  alternates: { canonical: "/chi-sono" },
 };
 
 export default function ChiSonoPage() {

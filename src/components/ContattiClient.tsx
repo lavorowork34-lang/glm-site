@@ -26,7 +26,7 @@ export default function ContattiClient() {
               Contattami
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-4xl mx-auto">
-              Hai domande o vuoi maggiori informazioni? Sono qui per aiutarti
+              Ricevo a Pescara presso BodyMind Clinic, in Via Piomba 20, e online. Scrivimi o chiamami per prenotare
             </p>
           </motion.div>
         </div>

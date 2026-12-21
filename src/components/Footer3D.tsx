@@ -149,7 +149,7 @@ export default function Footer3D() {
               >
                 <MapPin className="w-5 h-5 text-sky-400 flex-shrink-0 mt-1" />
 
-                <span>Via Piomba, 20, 65128 Pescara PE</span>
+                <span>BodyMind Clinic, Via Piomba 20, 65128 Pescara PE</span>
               </li>
 
               <li
@@ -191,7 +191,7 @@ export default function Footer3D() {
           className="pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center gap-4 text-gray-400 text-sm"
         >
           <p style={{ fontFamily: "'Poppins', sans-serif" }}>
-            © {currentYear} Dr. Gian Lorenzo Malvasi. Tutti i diritti riservati.
+            © {currentYear} Dott. Gianlorenzo Malvasi. Tutti i diritti riservati.
           </p>
 
           <div

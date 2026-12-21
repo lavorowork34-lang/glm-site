@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import ServiziClient from "../../components/ServiziClient";
 
 export const metadata: Metadata = {
-  title: "Servizi | Dr. Gian Lorenzo Malvasi - Nutrizione e Posturologia",
-  description: "Scopri i servizi del Dr. Malvasi: Nutrizione Clinica, Posturologia, Chinesiologia e Coaching. Percorsi personalizzati a Pescara e Online.",
-  keywords: ["nutrizione clinica", "posturologia", "chinesiologia", "coaching nutrizionale", "Pescara"],
+  title: "Servizi di nutrizione e postura a Pescara",
+  description:
+    "Nutrizione clinica e sportiva, dimagrimento, postura e chinesiologia a Pescara e online. Prenota al 338 848 0688.",
+  alternates: { canonical: "/servizi" },
 };
 
 export default function ServiziPage() {

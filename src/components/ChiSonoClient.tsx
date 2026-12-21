@@ -22,7 +22,7 @@ export default function ChiSonoClient() {
             transition={{ duration: 0.8 }}
             className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-sky-500 to-blue-700 bg-clip-text text-transparent"
           >
-            Le mie specializzazioni
+            Chi sono: le mie specializzazioni
           </motion.h1>
         </div>
       </section>

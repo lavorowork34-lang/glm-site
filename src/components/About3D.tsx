@@ -118,7 +118,7 @@ export default function About3D() {
                 <div className="relative w-full h-[400px] sm:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
                   <img
                     src="https://i.ibb.co/mVVKXpHq/IMG-20251206-WA0006.jpg"
-                    alt="Dr. Gian Lorenzo Malvasi"
+                    alt="Dott. Gianlorenzo Malvasi"
                     className="w-full h-full object-cover"
                   />
 
@@ -129,7 +129,7 @@ export default function About3D() {
                     className="text-2xl sm:text-3xl font-bold mb-2"
                     style={{ fontFamily: "'Poppins', sans-serif" }}
                   >
-                    Dr. Gian Lorenzo Malvasi
+                    Dott. Gianlorenzo Malvasi
                   </h3>
                   <p
                     className="text-base sm:text-lg opacity-90"

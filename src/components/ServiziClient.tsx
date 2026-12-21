@@ -23,7 +23,7 @@ export default function ServiziClient() {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-6xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-sky-500 to-blue-700 bg-clip-text text-transparent">
-              I Miei Servizi
+              I miei servizi a Pescara
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-4xl mx-auto">
               Soluzioni personalizzate per il tuo benessere: dalla nutrizione clinica al coaching lifestyle
